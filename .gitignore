@@ -1,0 +1,115 @@
+﻿# ============================================================
+# Python
+# ============================================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# Testing / caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# ============================================================
+# Environment variables / credentials / secrets
+# ============================================================
+
+.env
+.env.local
+.env.*
+!.env.example
+
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# ============================================================
+# Dataset files
+# ============================================================
+
+data/external/
+data/raw/
+data/downloads/
+data/videos/
+data/images/
+
+*.avi
+*.mp4
+*.mov
+*.mkv
+*.wmv
+
+# ============================================================
+# Model weights / checkpoints
+# ============================================================
+
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.bin
+*.safetensors
+
+weights/
+checkpoints/
+models/
+
+# ============================================================
+# Experiment outputs
+# ============================================================
+
+outputs/
+runs/
+logs/
+
+# ============================================================
+# Archives / generated bundles
+# ============================================================
+
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+
+gaitai_incidentgraph_training_bundle/
+
+# ============================================================
+# Debug / temporary files
+# ============================================================
+
+*.log
+*.tmp
+torch_appcontrol_error.txt
+*_error.txt
+
+# Old development scripts
+*_before_fix*
+*_before_stderr_fix*
+
+# ============================================================
+# IDE / Operating system
+# ============================================================
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

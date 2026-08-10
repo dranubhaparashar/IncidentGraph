@@ -1,0 +1,8 @@
+seed: 42
+incidents: 60
+missing_rate: 0.12
+contradiction_rate: 0.35
+modalities:
+  - rgb
+  - thermal
+  - depth

@@ -1,0 +1,18 @@
+annotation_root: data/external/meva-annotations/annotation/DIVA-phase-2/MEVA/kitware-meva-training
+video_root: data/external/meva-annotated
+processed_root: data/processed/meva_activity
+output_root: outputs/meva_activity
+max_videos: 40
+max_gb: 15
+min_class_count: 8
+model:
+  backbone: r3d_18
+  pretrained: true
+  frames: 16
+  crop_size: 112
+training:
+  epochs: 20
+  batch_size: 4
+  learning_rate: 0.0003
+  weight_decay: 0.0001
+  seed: 42

@@ -1,0 +1,15 @@
+methods:
+  - time_only
+  - appearance_only
+  - naive_fusion
+  - incidentgraph_fusion
+metrics:
+  - entity_f1
+  - event_f1
+  - temporal_order_accuracy
+  - contradiction_f1
+  - missing_evidence_f1
+  - provenance_coverage
+  - ece
+  - brier
+  - graph_score

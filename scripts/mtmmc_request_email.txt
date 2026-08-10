@@ -1,0 +1,16 @@
+Subject: [MTMMC benchmark request] Anubha Parashar, <Affiliation>
+
+Dear MTMMC Dataset Team,
+
+I am requesting academic access to the MTMMC benchmark for research on provenance-preserving, uncertainty-aware multi-camera incident reconstruction using synchronized RGB and thermal evidence.
+
+The dataset will be used only for non-commercial research and benchmarking. I will not redistribute the dataset or derived identifiable imagery. I will follow the signed MTMMC User Agreement, privacy requirements, publication restrictions, and citation requirements.
+
+Google account for access: <YOUR_GOOGLE_EMAIL>
+Affiliation: <YOUR_AFFILIATION>
+Intended tasks: RGB-thermal multi-camera tracking, cross-camera entity association, missing-modality experiments, contradiction-aware event reconstruction, and provenance evaluation.
+
+The signed agreement is attached.
+
+Sincerely,
+Anubha Parashar

@@ -1,0 +1,4 @@
+# Install the PyTorch build appropriate for your Windows/CUDA setup first.
+# See https://pytorch.org/get-started/locally/
+torch>=2.4
+torchvision>=0.19
