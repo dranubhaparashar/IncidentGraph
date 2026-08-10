@@ -113,3 +113,5 @@ torch_appcontrol_error.txt
 .DS_Store
 Thumbs.db
 desktop.ini
+
+data/
