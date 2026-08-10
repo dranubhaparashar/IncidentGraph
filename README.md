@@ -351,7 +351,7 @@ The research manuscript is under preparation. Until a stable publication identif
 
 ```bibtex
 @software{parashar_incidentgraph_2026,
-  author = {Parashar, Apoorva},
+  author = {Parashar, Anubha},
   title = {IncidentGraph: Provenance-Preserving Heterogeneous Evidence Fusion for Uncertainty-Aware Multi-Camera Incident Reconstruction},
   year = {2026},
   url = {https://github.com/dranubhaparashar/IncidentGraph}
